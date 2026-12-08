@@ -7,18 +7,27 @@ I'm interested in the intersection of design, technology, data, and business. I 
 Currently Learning
 
 Microsoft Excel and Product Analytics
+
 SQL and Data Analysis
+
 HTML and CSS
+
 JavaScript
+
 UX/UI and Product Design
 
 Skills
+
 Figma
+
 Adobe Creative Suite
+
 Visual Communication
+
 UX/UI Design
 
 Connect With Me
 
-Portfolio: nathankorth.netlify.app
+Portfolio: https://nathankorth.netlify.app
+
 LinkedIn: https://linkedin.com/in/nathankorth
