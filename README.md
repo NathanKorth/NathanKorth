@@ -1,16 +1,24 @@
-## Hi there 👋
+Hi, I'm Nathan 👋
 
-<!--
-**NathanKorth/NathanKorth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Visual Communication student at Seattle Pacific University pursuing Product Design and UX/UI.
 
-Here are some ideas to get you started:
+I'm interested in the intersection of design, technology, data, and business. I enjoy turning complex problems into simple and meaningful experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently Learning
+
+Microsoft Excel and Product Analytics
+SQL and Data Analysis
+HTML and CSS
+JavaScript
+UX/UI and Product Design
+
+Skills
+Figma
+Adobe Creative Suite
+Visual Communication
+UX/UI Design
+
+Connect With Me
+
+Portfolio: nathankorth.netlify.app
+LinkedIn: https://linkedin.com/in/nathankorth
