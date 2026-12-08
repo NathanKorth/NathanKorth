@@ -1,32 +1,32 @@
-Hi, I'm Nathan 👋
+**Hi, I'm Nathan** 👋
 
-I'm a Visual Communication student at Seattle Pacific University pursuing Product Design and UX/UI.
+I'm a **Visual Communication student at Seattle Pacific University** pursuing **Product Design and UX/UI.**
 
-I'm interested in the intersection of design, technology, data, and business. I enjoy turning complex problems into simple and meaningful experiences.
+I'm interested in the intersection of **design, technology, data, and business.** I enjoy turning complex problems into simple and meaningful experiences.
 
-Currently Learning
+**Currently Learning**
 
-Microsoft Excel and Product Analytics
+- Microsoft Excel and Product Analytics
 
-SQL and Data Analysis
+- SQL and Data Analysis
 
-HTML and CSS
+- HTML and CSS
 
-JavaScript
+- JavaScript
 
-UX/UI and Product Design
+- UX/UI and Product Design
 
-Skills
+**Skills**
 
-Figma
+- Figma
 
-Adobe Creative Suite
+- Adobe Creative Suite
 
-Visual Communication
+- Visual Communication
 
-UX/UI Design
+- UX/UI Design
 
-Connect With Me
+**Connect With Me**
 
 Portfolio: https://nathankorth.netlify.app
 
